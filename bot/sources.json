@@ -1,0 +1,65 @@
+[
+ {
+  "name": "SEC (Комиссия по ценным бумагам США)",
+  "url": "https://www.sec.gov/news/pressreleases.rss",
+  "type": "regulator"
+ },
+ {
+  "name": "CFTC (Комиссия по торговле товарными фьючерсами США)",
+  "url": "https://www.cftc.gov/RSS/RSSGP/rssgp.xml",
+  "type": "regulator"
+ },
+ {
+  "name": "ФРС США",
+  "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+  "type": "macro"
+ },
+ {
+  "name": "ЕЦБ",
+  "url": "https://www.ecb.europa.eu/rss/press.html",
+  "type": "macro"
+ },
+ {
+  "name": "Bitcoin Core",
+  "url": "https://bitcoincore.org/en/rss.xml",
+  "type": "project"
+ },
+ {
+  "name": "Ethereum Foundation",
+  "url": "https://blog.ethereum.org/en/feed.xml",
+  "type": "project"
+ },
+ {
+  "name": "Solana",
+  "url": "https://solana.com/news/rss.xml",
+  "type": "project"
+ },
+ {
+  "name": "Tether",
+  "url": "https://tether.io/feed/",
+  "type": "issuer"
+ },
+ {
+  "name": "Kraken",
+  "url": "https://blog.kraken.com/rss.xml",
+  "type": "exchange"
+ },
+ {
+  "name": "Binance",
+  "url": "https://t.me/s/binance_announcements",
+  "type": "exchange",
+  "format": "telegram"
+ },
+ {
+  "name": "OKX",
+  "url": "https://www.okx.com/api/v5/support/announcements",
+  "type": "exchange",
+  "format": "okx_api"
+ },
+ {
+  "name": "Hyperliquid",
+  "url": "https://t.me/s/hyperliquid_announcements",
+  "type": "project",
+  "format": "telegram"
+ }
+]

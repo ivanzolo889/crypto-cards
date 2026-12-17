@@ -1,0 +1,41 @@
+name: crypto-news-bot
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # каждые 30 минут (GitHub может запускать с задержкой)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crypto-news-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run bot
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          MODE: ${{ vars.MODE || 'draft' }}
+          MAX_POSTS_PER_RUN: ${{ vars.MAX_POSTS_PER_RUN || '1' }}
+          MAX_POSTS_PER_DAY: ${{ vars.MAX_POSTS_PER_DAY || '10' }}
+          INCLUDE_LINK: ${{ vars.INCLUDE_LINK || '0' }}
+        run: python bot.py
+      - name: Save state
+        run: |
+          git config user.name "crypto-news-bot"
+          git config user.email "crypto-news-bot@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet || git commit -m "state: $(date -u +%FT%TZ)"
+          git pull --rebase --autostash && git push
