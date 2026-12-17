@@ -1,0 +1,11 @@
+[
+  {"name":"SEC","url":"https://www.sec.gov/news/pressreleases.rss","type":"regulator"},
+  {"name":"CFTC","url":"https://www.cftc.gov/RSS/RSSGP/rssgp.xml","type":"regulator"},
+  {"name":"Federal Reserve","url":"https://www.federalreserve.gov/feeds/press_all.xml","type":"macro"},
+  {"name":"European Central Bank","url":"https://www.ecb.europa.eu/rss/press.html","type":"macro"},
+  {"name":"Bitcoin Core","url":"https://bitcoincore.org/en/rss.xml","type":"project"},
+  {"name":"Ethereum Foundation","url":"https://blog.ethereum.org/en/feed.xml","type":"project"},
+  {"name":"Solana","url":"https://solana.com/news/rss.xml","type":"project"},
+  {"name":"Tether","url":"https://tether.io/feed/","type":"issuer"},
+  {"name":"Kraken","url":"https://blog.kraken.com/rss.xml","type":"exchange"}
+]
